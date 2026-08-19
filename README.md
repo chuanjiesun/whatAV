@@ -1,3 +1,5 @@
+
+
 # whatAV
 detect AV on windows via process name
 
@@ -5,7 +7,7 @@ detect AV on windows via process name
 > Golang, easy compile to exe
 
 # output
-> console and results.txt
+> console and results.txt in the current directory
 
 # preview 
 ![image](https://github.com/chuanjiesun/whatAV/blob/master/whatAV.png)
